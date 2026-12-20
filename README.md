@@ -1,28 +1,23 @@
 # Layer Panel Pro (QGIS 4.x / Qt6)
 
-Installazione: copia la cartella `layer_panel_pro` in
-`<profilo QGIS>/python/plugins/` (Impostazioni > Cartelle profili utente) oppure
-Plugin > Gestisci e installa > Installa da ZIP, poi attiva "Layer Panel Pro".
+**Installation**: Copy the layer_panel_pro folder into:
 
-Il pannello "Layer Pro" viene affiancato (e per default sostituisce) al pannello Layer originale.
-Opzioni e comandi si personalizzano con l'ingranaggio accanto al filtro.
+<QGIS profile>/python/plugins/ (Settings > User Profiles > Profile Folders)
 
+Alternatively, go to **Plugins > Manage and Install Plugins > Install from ZIP**, then enable **Layer Panel Pro**.
 
-## Correzioni e nuove funzioni (1.0.4)
+The **Layer Pro** panel is added alongside the original QGIS Layer Panel and, by default, replaces it. Options and commands can be customized using the gear icon next to the filter box.
 
-- Rinomina layer e gruppi tramite finestra dedicata, senza dipendere dall'editing inline della vista ad albero.
-- Il comando **Esporta** propone formati coerenti con il tipo di layer:
-  - vettoriali: GeoPackage, Shapefile, GeoJSON, CSV e KML;
-  - raster: GeoTIFF, PNG, JPEG e VRT.
-- Il menu contestuale del layer include gli stessi formati di esportazione.
-- Gli esiti delle esportazioni vengono riportati nella barra messaggi del pannello.
+## Version 1.0.0
+- Rename layers and groups using a dedicated dialog, without relying on inline editing in the layer tree view.
+- The Export command automatically suggests formats appropriate to the layer type:
+  - Vector layers: GeoPackage, Shapefile, GeoJSON, CSV, and KML.
+  - Raster layers: GeoTIFF, PNG, JPEG, and VRT.
+- The layer context menu includes the same export formats.
+- Export results and status messages are displayed in the panel's message bar.
+- Group context menu: Copy Group and Paste Group.
+- Copying a group preserves its structure, contained layers, and visibility settings. Pasting creates an independent copy with an automatically generated unique name.
+- Layer context menu: explicit Show Layer and Hide Layer commands, available according to the current visibility state.
+- The Paste Group command is also available by right-clicking an empty area of the layer tree.
 
-Nota: la verifica statica del codice non sostituisce una prova nell'installazione QGIS effettivamente utilizzata; driver GDAL/OGR disponibili e versione QGIS possono influire sui formati supportati.
-
-
-## Correzioni e nuove funzioni (1.0.5)
-
-- Menu contestuale dei gruppi: **Copia gruppo** e **Incolla gruppo**.
-- La copia conserva struttura, layer contenuti e impostazioni di visibilità; l'incolla crea una copia indipendente con nome automatico non duplicato.
-- Menu contestuale del layer: comandi espliciti **Mostra layer** e **Nascondi layer**, disponibili in base allo stato corrente.
-- Il comando **Incolla gruppo** è disponibile anche facendo clic nello spazio vuoto dell'albero.
+Note: Static code analysis does not replace testing in the actual QGIS installation. Available GDAL/OGR drivers and the QGIS version may affect which formats are supported.
