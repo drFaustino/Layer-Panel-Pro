@@ -1,0 +1,18 @@
+[general]
+name=Layer Panel Pro
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Transform the standard QGIS Layer Panel into a professional, powerful, and fully customizable workspace. Featuring a fixed command toolbar, advanced layer styling, multiple viewing modes, streamlined data imports, and intelligent drag-and-drop functionality, the plugin brings all essential layer management tools together in one intuitive interface. Designed to improve organization, simplify everyday operations, and speed up GIS workflows, it offers a smarter and more efficient way to manage layers in QGIS.
+version=1.0.0
+author=Dr. Geol. Faustino Cetraro
+email=geol-faustino@libero.it
+about=Enhance or replace the standard QGIS Layer Panel with a professional, fully customizable interface featuring a permanently visible, multi-row command toolbar. Quickly access essential tools for importing data, managing groups, applying styles, switching views, zooming, and editing. Benefit from colorful icons, customizable commands, and intelligent drag-and-drop support for a wide range of formats, including vector and raster layers, SQLite/GeoPackage databases, CSV/TXT files, Excel spreadsheets, QML/SLD styles, QLR layer definitions, QPT layouts, and complete QGIS projects. All supported files are handled through QGIS native import dialogs, ensuring seamless integration with existing workflows. A smarter, more flexible, and efficient way to manage layers and data directly within QGIS.
+homepage=https://github.com/drFaustino/Layer-Panel-Pro
+repository=https://github.com/drFaustino/Layer-Panel-Pro
+tracker=https://github.com/drFaustino/Layer-Panel-Pro
+category=Plugins
+icon=icon.svg
+experimental=False
+deprecated=False
+tags=layer,pannel,group,style,theme,drag and drop,import
